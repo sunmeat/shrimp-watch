@@ -2,12 +2,12 @@
   "product": "Королівська креветка сира, дефростована 40/60",
   "productUrl": "https://silpo.ua/product/krevetka-korolivska-syra-defrostovana-40-60-864122",
   "currentPrice": 29.9,
-  "regularPrice": 59.9,
-  "isSale": true,
+  "regularPrice": null,
+  "isSale": false,
   "alertPriceThreshold": 40,
   "belowThreshold": true,
   "alertEmailSent": true,
-  "lastCheckedAt": "2026-11-29T20:37:51.764Z",
+  "lastCheckedAt": "2026-11-30T08:33:33.206Z",
   "priceHistory": [
     {
       "priceUah": 29.9,
@@ -252,10 +252,14 @@
     {
       "priceUah": 29.9,
       "checkedAt": "2026-11-29T20:37:51.764Z"
+    },
+    {
+      "priceUah": 29.9,
+      "checkedAt": "2026-11-30T08:33:33.206Z"
     }
   ],
   "source": "Forly.club Silpo listing (Kyiv reference)",
-  "observedAt": "2026-11-29T03:00:00.000Z",
+  "observedAt": "2026-11-30T03:00:00.000Z",
   "priceScope": "reference_kyiv",
   "storeSpecificAvailability": "not_verified_for_odesa"
 }
