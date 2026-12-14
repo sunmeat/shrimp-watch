@@ -7,7 +7,7 @@
   "alertPriceThreshold": 40,
   "belowThreshold": true,
   "alertEmailSent": false,
-  "lastCheckedAt": "2026-12-13T21:47:30.282Z",
+  "lastCheckedAt": "2026-12-14T14:19:19.744Z",
   "priceHistory": [
     {
       "priceUah": 29.9,
@@ -324,10 +324,14 @@
     {
       "priceUah": 34.9,
       "checkedAt": "2026-12-13T21:47:30.282Z"
+    },
+    {
+      "priceUah": 34.9,
+      "checkedAt": "2026-12-14T14:19:19.744Z"
     }
   ],
   "source": "Forly.club Silpo listing (Kyiv reference)",
-  "observedAt": "2026-12-13T03:00:00.000Z",
+  "observedAt": "2026-12-14T03:00:00.000Z",
   "priceScope": "reference_kyiv",
   "storeSpecificAvailability": "not_verified_for_odesa"
 }
