@@ -7,7 +7,7 @@
   "alertPriceThreshold": 40,
   "belowThreshold": true,
   "alertEmailSent": false,
-  "lastCheckedAt": "2026-12-26T13:16:22.899Z",
+  "lastCheckedAt": "2026-12-26T21:56:57.141Z",
   "priceHistory": [
     {
       "priceUah": 29.9,
@@ -448,6 +448,10 @@
     {
       "priceUah": 34.9,
       "checkedAt": "2026-12-26T13:16:22.899Z"
+    },
+    {
+      "priceUah": 34.9,
+      "checkedAt": "2026-12-26T21:56:57.141Z"
     }
   ],
   "source": "Forly.club Silpo listing (Kyiv reference)",
